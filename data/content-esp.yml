@@ -1,12 +1,13 @@
 # Secciones específicas en español
 subtitle:
   - Ingeniero Electrónico
-  - Ingeniero DevOps
-  - Desarrollo de Software
+  - Ingeniero DevOps e Infraestructura Robótica
+  - Committer — ROS Infrastructure PMC
 summary: >
-  Ingeniero Electrónico con sólida experiencia como Ingeniero DevOps en entornos de misión crítica.
-  Experto en automatización de pipelines CI/CD, contenerización, infraestructura cloud y on-premise,
-  y sistemas Linux. Fuerte formación en electrónica embebida y sistemas críticos.
+  Ingeniero Electrónico con sólida experiencia como Ingeniero DevOps e Infraestructura en entornos
+  robóticos, aeroespaciales y nucleares de misión crítica. Committer del ROS Infrastructure PMC
+  especializado en automatización CI/CD, pipelines de build/release de ROS 2, contenerización,
+  sistemas Linux cloud/on-premise y flujos de ingeniería asistidos por IA.
 education:
   - date:
       year: '2021'
@@ -34,29 +35,28 @@ experiences:
       end: '-'
       start: '2025'
     details:
-      - text: Ingeniero DevOps y de infraestructura robótica trabajando con Intrinsic en herramientas ROS 2, CI/CD e ingeniería de plataformas.
-      - text: Committer del ROS Infrastructure PMC, manteniendo herramientas core de build, empaquetado y releases de ROS 2 (ros_buildfarm, colcon, rosdistro, rosdep).
-      - text: Administré clusters de Kubernetes y cargas contenerizadas para simulación robótica, builds y entornos de testing.
-      - text: Automaticé flujos de infraestructura y releases mediante Python, Bash, Docker y herramientas de Infrastructure as Code.
+      - text: 'Committer del ROS Infrastructure PMC: mantenimiento y evolución del tooling core de build, empaquetado y releases de ROS 2 (ros_buildfarm, colcon, rosdistro, rosdep, bloom).'
+      - text: Colaboración con Intrinsic en infraestructura de plataformas robóticas, pipelines CI/CD, automatización de builds y entornos Linux/contenedores reproducibles.
+      - text: Operación de clusters Kubernetes y cargas contenerizadas para simulación robótica, testing automatizado y distribución de software.
+      - text: Adopción de flujos de ingeniería asistidos por IA y automatización con agentes (LLMs, Python, Bash) para acelerar tooling, testing y mantenimiento de infraestructura.
     place: Ekumen
     place_url: https://ekumenlabs.com/
-    title: DevOps Engineer
+    title: Ingeniero DevOps e Infraestructura Robótica
   - date:
       end: '2024'
       start: '2022'
     details:
-      - text: Lideré la automatización y el mantenimiento de pipelines CI/CD para software satelital usando GitLab y Python.
+      - text: Lideré la automatización y mantenimiento de pipelines CI/CD para software satelital usando GitLab CI y Python.
       - text: Desplegué y gestioné servicios contenerizados en entornos Linux embebidos.
       - text: Colaboré con equipos de firmware y software para optimizar procesos de lanzamiento.
-      - text: Desarrollé herramientas internas para automatización de build/test en entornos restringidos.
+      - text: Desarrollé herramientas internas de automatización de build/test para entornos restringidos.
     place: Satellogic
     place_url: https://satellogic.com/
     title: Ingeniero DevOps
   - date:
       year: '2021'
     details:
-      - text: Desarrollé servicios backend usando Spring Boot y Django en una arquitectura de microservicios.
-      - text: Colaboré en desarrollo full-stack e integración de APIs REST.
+      - text: Desarrollé microservicios backend con Spring Boot y Django e integración de APIs REST.
     place: Teczara
     place_url: https://teczara.com/
     title: Desarrollador Web
@@ -71,12 +71,20 @@ experiences:
     title: Diseño Electrónico y de Sistemas Críticos
 projects:
   - date:
+      end: '-'
+      start: '2025'
+    details:
+      - Committer core manteniendo pipelines del buildfarm de ROS 2, tooling de empaquetado colcon/PEP 517, especificaciones rosdistro (REPs) y distribución Debian/APT.
+      - Desarrollo de flujos de validación y testing automatizado para definiciones de infraestructura ROS 2 y releases multi-distro.
+    place: Open Robotics / ROS Infrastructure PMC
+    url: https://github.com/ros-infrastructure
+    title: Infraestructura de Build y Releases de ROS 2
+  - date:
       end: '2024'
       start: '2022'
     details:
-      - Lideré los procesos DevOps para software embebido y de sistemas operativos usados en satélites en órbita baja.
-      - Desarrollé y optimicé pipelines CI/CD usando GitLab, Python, Docker y Bash para entornos restringidos.
-      - Mantuve infraestructura para pruebas y despliegue automatizado en sistemas embebidos basados en Linux.
+      - Ingeniería de pipelines GitLab CI/CD y Docker para Linux embebido y software de vuelo en satélites de órbita baja.
+      - Mantenimiento de infraestructura de testing y despliegue automatizado para releases satelitales en entornos restringidos.
     place: Satellogic
     url: https://satellogic.com/
     title: Constelación de Satélites en Órbita Baja
@@ -84,18 +92,8 @@ projects:
       end: '2022'
       start: '2017'
     details:
-      - Participé en el diseño e implementación de sistemas críticos para el reactor nuclear RA-10.
-      - Desarrollé sistemas electrónicos de seguridad e infraestructura de monitoreo como parte del equipo de Instrumentación y Control.
-      - Contribuí a la confiabilidad a largo plazo y cumplimiento de subsistemas electrónicos de alta integridad en entornos regulados.
+      - Diseño e implementación de sistemas electrónicos de seguridad y monitoreo de alta integridad para el reactor nuclear RA-10 (equipo de I&C).
+      - Aseguramiento de confiabilidad a largo plazo y cumplimiento normativo en subsistemas de instrumentación de misión crítica.
     place: CNEA-IyC
     url: https://www.argentina.gob.ar/cnea/investigacion-y-desarrollo
     title: Reactor Nuclear RA-10
-  - date:
-      end: '2013'
-      start: '2011'
-    details:
-      - Diseñé e implementé hardware de acondicionamiento de señal para contador Geiger
-      - Programé adquisición de datos con microcontrolador Microchip PIC.
-    place: UNC-FCEFyN
-    url: https://fcefyn.unc.edu.ar/
-    title: 'Tesis de Ingeniería Electrónica: Contador Geiger'

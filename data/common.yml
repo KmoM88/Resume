@@ -29,31 +29,25 @@ contact:
     text: Linkedin
     url: https://www.linkedin.com/in/federicodanielrossimescolatti/
 skills:
+  Robotics & Packaging:
+  - ROS 2 / ROS Infra PMC
+  - ros_buildfarm / colcon
+  - Debian / APT Packaging
+  CI/CD & Infrastructure:
+  - GitHub Actions / GitLab CI
+  - Docker / Kubernetes / Helm
+  - AWS / Linux (Debian/Ubuntu)
+  AI & Automation:
+  - AI Agents / LLM Workflows
+  - Agentic Engineering Tooling
+  - Local LLMs (Ollama) / ADK
   Languages & Scripting:
-  - Bash
   - Python
+  - Bash
   - C
-  CI/CD & Automation:
-  - GitLab CI
-  - GitHub Actions
-  Containers & Orchestration:
-  - Docker
-  - Kubernetes
-  - Helm
-  Cloud Platforms:
-  - AWS
-  Monitoring & Logging:
-  - Prometheus
-  - Grafana
-  Robotics & Critical Systems:
-  - ROS 2 / ROS Infra
-  - Embedded Systems
-  - Electronic Design
-  - System Reliability
-  OS & Networking:
-  - Linux (Debian/Ubuntu)
-  - Nginx
-  - SSH / VPN / DNS
+  Observability & Critical Systems:
+  - Prometheus / Grafana
+  - Embedded & Critical Systems
 pdf_url: RossiFederico-CV.pdf
 pdf_url_esp: RossiFederico-CV-esp.pdf
 cv_url: https://cv.federicorossi.com.ar

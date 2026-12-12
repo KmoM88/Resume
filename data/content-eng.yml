@@ -1,12 +1,13 @@
 # Secciones específicas en inglés
 subtitle:
   - Electronic Engineer
-  - DevOps Engineer
-  - Software Development
+  - DevOps & Robotics Infrastructure Engineer
+  - ROS Infrastructure PMC Committer
 summary: >
-  Electronic Engineer with solid experience as a DevOps Engineer in mission-critical environments.
-  Expert in CI/CD pipeline automation, containerization, cloud & on premise infrastructure,
-  and Linux systems. Strong background in embedded electronics and critical systems.
+  Electronic Engineer with solid experience as a DevOps & Infrastructure Engineer in robotics,
+  aerospace, and nuclear mission-critical environments. ROS Infrastructure PMC Committer specializing
+  in CI/CD automation, ROS 2 build/release pipelines, containerization, cloud & on-prem Linux systems,
+  and AI-assisted engineering workflows.
 education:
   - date:
       year: '2021'
@@ -34,29 +35,28 @@ experiences:
       end: '-'
       start: '2025'
     details:
-      - text: Robotics infrastructure and DevOps engineer working with Intrinsic, supporting ROS 2 tooling, CI/CD, and platform engineering.
-      - text: ROS Infrastructure PMC Committer, maintaining core ROS 2 build, packaging, and release tools (ros_buildfarm, colcon, rosdistro, rosdep).
-      - text: Managed Kubernetes clusters and containerized workloads across robotics simulation, build, and testing environments.
-      - text: Automated infrastructure and release workflows using Python, Bash, Docker, and Infrastructure as Code tools.
+      - text: 'ROS Infrastructure PMC Committer: maintain and evolve core ROS 2 build, packaging, and release tooling (ros_buildfarm, colcon, rosdistro, rosdep, bloom).'
+      - text: Collaborating with Intrinsic on robotics platform infrastructure, CI/CD pipelines, build automation, and reproducible container/Linux environments.
+      - text: Operated Kubernetes clusters and containerized workloads supporting robotics simulation, automated testing, and software distribution.
+      - text: Adopted AI-assisted engineering and agentic automation workflows (LLMs, Python, Bash) to accelerate infrastructure tooling, testing, and maintenance.
     place: Ekumen
     place_url: https://ekumenlabs.com/
-    title: DevOps Engineer
+    title: DevOps & Robotics Infrastructure Engineer
   - date:
       end: '2024'
       start: '2022'
     details:
-      - text: Led the automation and maintenance of CI/CD pipelines for satellite software using GitLab and Python.
+      - text: Led automation and maintenance of CI/CD pipelines for satellite software using GitLab CI and Python.
       - text: Deployed and managed containerized services in embedded Linux environments.
       - text: Collaborated with firmware and software teams to streamline release processes.
-      - text: Developed internal tools for build/test automation in constrained environments.
+      - text: Built internal build/test automation tools for constrained onboard environments.
     place: Satellogic
     place_url: https://satellogic.com/
     title: DevOps Engineer
   - date:
       year: '2021'
     details:
-      - text: Developed backend services using Spring Boot and Django within a microservices architecture.
-      - text: Collaborated on full-stack development and REST API integration.
+      - text: Developed backend microservices using Spring Boot and Django with REST API integrations.
     place: Teczara
     place_url: https://teczara.com/
     title: Web Developer
@@ -71,12 +71,20 @@ experiences:
     title: Electronic & Critical System Design
 projects:
   - date:
+      end: '-'
+      start: '2025'
+    details:
+      - Core committer maintaining ROS 2 buildfarm pipelines, colcon/PEP 517 packaging tooling, rosdistro specifications (REPs), and Debian/APT distribution.
+      - Built automated testing and validation workflows for ROS 2 infrastructure definitions and multi-distro releases.
+    place: Open Robotics / ROS Infrastructure PMC
+    url: https://github.com/ros-infrastructure
+    title: ROS 2 Build & Release Infrastructure
+  - date:
       end: '2024'
       start: '2022'
     details:
-      - Led the DevOps processes for embedded and operating system software used in low-Earth-orbit satellites.
-      - Developed and optimized CI/CD pipelines using GitLab, Python, Docker, and Bash for constrained environments.
-      - Maintained infrastructure for automated testing and deployment in Linux-based embedded systems.
+      - Engineered GitLab CI/CD and Docker pipelines for embedded Linux and flight software across low-Earth-orbit satellites.
+      - Maintained automated test and release infrastructure for resource-constrained satellite deployments.
     place: Satellogic
     url: https://satellogic.com/
     title: Low-Earth-Orbit Satellite Constellation
@@ -84,18 +92,8 @@ projects:
       end: '2022'
       start: '2017'
     details:
-      - Participated in the design and implementation of critical systems for the RA-10 nuclear research reactor.
-      - Developed electronic safety systems and monitoring infrastructure as part of the Instrumentation & Control team.
-      - Contributed to long-term reliability and compliance of high-integrity electronic subsystems in regulated environments.
+      - Designed and implemented high-integrity electronic safety and monitoring systems for the RA-10 nuclear research reactor (I&C team).
+      - Ensured long-term reliability and regulatory compliance across mission-critical instrumentation subsystems.
     place: CNEA-IyC
     url: https://www.argentina.gob.ar/cnea/investigacion-y-desarrollo
     title: Nuclear Reactor RA-10
-  - date:
-      end: '2013'
-      start: '2011'
-    details:
-      - Designed and implemented Geiger Counter signal conditioning hardware
-      - Programmed data acquisition with Microchip PIC microcontroller.
-    place: UNC-FCEFyN
-    url: https://fcefyn.unc.edu.ar/
-    title: 'Electronic Engineer Thesis: Geiger Counter'
