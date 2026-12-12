@@ -1,13 +1,13 @@
 # Secciones específicas en inglés
 subtitle:
   - Electronic Engineer
-  - DevOps & Robotics Infrastructure Engineer
+  - DevOps & Infrastructure Engineer
   - ROS Infrastructure PMC Committer
 summary: >
-  Electronic Engineer with solid experience as a DevOps & Infrastructure Engineer in robotics,
-  aerospace, and nuclear mission-critical environments. ROS Infrastructure PMC Committer specializing
-  in CI/CD automation, ROS 2 build/release pipelines, containerization, cloud & on-prem Linux systems,
-  and AI-assisted engineering workflows.
+  Electronic Engineer with solid experience as a DevOps & Infrastructure Engineer across
+  mission-critical industries—nuclear, aerospace, and robotics. ROS Infrastructure PMC Committer
+  specializing in CI/CD automation, build/release pipelines, containerization, cloud & on-prem
+  Linux systems, and AI-assisted engineering workflows.
 education:
   - date:
       year: '2021'
@@ -41,7 +41,7 @@ experiences:
       - text: Adopted AI-assisted engineering and agentic automation workflows (LLMs, Python, Bash) to accelerate infrastructure tooling, testing, and maintenance.
     place: Ekumen
     place_url: https://ekumenlabs.com/
-    title: DevOps & Robotics Infrastructure Engineer
+    title: DevOps & Infrastructure Engineer
   - date:
       end: '2024'
       start: '2022'

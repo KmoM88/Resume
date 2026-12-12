@@ -1,12 +1,12 @@
 # Secciones específicas en español
 subtitle:
   - Ingeniero Electrónico
-  - Ingeniero DevOps e Infraestructura Robótica
+  - Ingeniero DevOps e Infraestructura
   - Committer — ROS Infrastructure PMC
 summary: >
-  Ingeniero Electrónico con sólida experiencia como Ingeniero DevOps e Infraestructura en entornos
-  robóticos, aeroespaciales y nucleares de misión crítica. Committer del ROS Infrastructure PMC
-  especializado en automatización CI/CD, pipelines de build/release de ROS 2, contenerización,
+  Ingeniero Electrónico con sólida experiencia como Ingeniero DevOps e Infraestructura en
+  industrias de misión crítica: nuclear, aeroespacial y robótica. Committer del ROS Infrastructure
+  PMC especializado en automatización CI/CD, pipelines de build y releases, contenerización,
   sistemas Linux cloud/on-premise y flujos de ingeniería asistidos por IA.
 education:
   - date:
@@ -41,7 +41,7 @@ experiences:
       - text: Adopción de flujos de ingeniería asistidos por IA y automatización con agentes (LLMs, Python, Bash) para acelerar tooling, testing y mantenimiento de infraestructura.
     place: Ekumen
     place_url: https://ekumenlabs.com/
-    title: Ingeniero DevOps e Infraestructura Robótica
+    title: Ingeniero DevOps e Infraestructura
   - date:
       end: '2024'
       start: '2022'
