@@ -1,0 +1,54 @@
+name: Build Resume & Export PDFs
+
+on:
+  push:
+    branches:
+      - master
+      - "feat/**"
+  pull_request:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Install Playwright Chromium & fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-open-sans
+          python -m playwright install --with-deps chromium
+
+      - name: Render HTML from YAML
+        run: python src/yaml_to_html.py
+
+      - name: Export PDFs via Chromium
+        run: python src/to_pdf.py
+
+      - name: Upload generated artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: resume-output
+          path: |
+            docs/index.html
+            docs/index-esp.html
+            docs/RossiFederico-CV.pdf
+            docs/RossiFederico-CV-esp.pdf
+          retention-days: 14

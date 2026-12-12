@@ -45,7 +45,8 @@ skills:
   Monitoring & Logging:
   - Prometheus
   - Grafana
-  Electronics/Critical Systems:
+  Robotics & Critical Systems:
+  - ROS 2 / ROS Infra
   - Embedded Systems
   - Electronic Design
   - System Reliability

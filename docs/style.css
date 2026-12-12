@@ -447,3 +447,14 @@ li{
     margin: 0;
     text-align: justify;
 }
+
+@media print {
+    body {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .lang-switch {
+        display: none;
+    }
+}
