@@ -3,3 +3,12 @@ docs/index.html
 docs/index-esp.html
 docs/RossiFederico-CV.pdf
 docs/RossiFederico-CV-esp.pdf
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+.cloudflare/
+node_modules/
